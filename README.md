@@ -18,3 +18,7 @@ python -m unittest
 ```
 
 Requires Python 3.8 or newer. No third-party packages.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

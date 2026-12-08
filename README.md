@@ -1,5 +1,7 @@
 # Python Calendar
 
+[![tests](https://github.com/eliasdphiri/Python-Calendar/actions/workflows/tests.yml/badge.svg)](https://github.com/eliasdphiri/Python-Calendar/actions/workflows/tests.yml)
+
 Prints a month calendar in the terminal using Python's standard library.
 
 ## Run
